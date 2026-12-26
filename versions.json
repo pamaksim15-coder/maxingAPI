@@ -2,12 +2,8 @@
   "mini_zoo": {
     "versions": [
       {
-        "version": "MiniZoo 3.0 (Последняя)",
+        "version": "Mini Zoo 3.0 (Последняя)",
         "url": "https://github.com/pamaksim15-coder/maxingAPI/releases/download/v3.0/MiniZoo_v3.0.zip"
-      },
-      {
-        "version": "MiniZoo 2.0",
-        "url": "https://github.com/pamaksim15-coder/maxingAPI/releases/download/v2.0/MiniZoo_v2.0.zip"
       }
     ],
     "official_url": "https://github.com/pamaksim15-coder/maxingAPI/releases"
@@ -15,8 +11,8 @@
   "black_corridor": {
     "versions": [
       {
-        "version": "Black Corridor 1.5",
-        "url": "https://github.com/pamaksim15-coder/maxingAPI/releases/download/v1.5/BlackCorridor_v1.5.zip"
+        "version": "Black Corridor 1.6 (Последняя)",
+        "url": "https://github.com/pamaksim15-coder/maxingAPI/releases/download/v1.6/BlackCorridor_v1.6.zip"
       }
     ],
     "official_url": "https://github.com/pamaksim15-coder/maxingAPI/releases"

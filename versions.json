@@ -24,5 +24,14 @@
       }
     ],
     "official_url": "https://github.com/pamaksim15-coder/maxingAPI/releases"
+  },
+  "grand_farm": {
+    "versions": [
+      {
+        "version": "GrandFarm 1.0 (Последняя)",
+        "url": "https://github.com/pamaksim15-coder/maxingAPI/releases/download/v1.0/GrandFarm_v1.0.zip"
+      }
+    ],
+    "official_url": "https://github.com/pamaksim15-coder/maxingAPI/releases"
   }
 }
